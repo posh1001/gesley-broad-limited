@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services | Gesley Broad Limited</title>
+
+    <!-- Tailwind CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <script
+      src="https://kit.fontawesome.com/a2e0e6ad61.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Animate & AOS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f9fafb;
+      }
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+      .active-filter {
+        background-color: #2563eb !important;
+        color: white !important;
+      }
+    </style>
+  </head>
+  <body class="text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+         <a href="index.html">
+           <img src="/images/logo.png" alt="logo" style="width: 120px;">
+         </a>
+      
+        <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+          <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+          <a href="about.html" class="hover:text-blue-600 transition">About</a>
+          <a href="projects.html" class="text-blue-600 font-semibold">Services</a>
+          <a href="contact.html" class="hover:text-blue-600 transition">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      class="text-center py-24 bg-gradient-to-r from-blue-50 to-blue-100"
+    >
+      <h2 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">
+        Our Services
+      </h2>
+      <p
+        class="text-gray-600 max-w-2xl mx-auto mb-8"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        At Gesley Broad Limited, our services cover every aspect of modern
+        security, from electronic and structural systems to specialized banking
+        and corporate security infrastructure.
+      </p>
+    </section>
+
+    <!-- Search & Filter -->
+    <section
+      class="max-w-7xl mx-auto px-6 mb-10"
+      data-aos="fade-up"
+      data-aos-delay="200"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-center bg-white rounded-2xl shadow p-4 md:p-6 gap-4"
+      >
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="🔍 Search services..."
+          class="w-full md:w-1/3 border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+
+        <div class="flex flex-wrap justify-center gap-3">
+          <button
+            class="filter-btn px-4 py-2 bg-blue-600 text-white rounded-lg transition active-filter"
+            data-category="all"
+          >
+            <i class="fas fa-layer-group"></i> All
+          </button>
+          <button
+            class="filter-btn px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 transition"
+            data-category="electronic"
+          >
+            <i class="fas fa-cctv"></i> Electronic
+          </button>
+          <button
+            class="filter-btn px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 transition"
+            data-category="physical"
+          >
+            <i class="fas fa-hard-hat"></i> Physical
+          </button>
+          <button
+            class="filter-btn px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 transition"
+            data-category="banking"
+          >
+            <i class="fas fa-university"></i> Banking
+          </button>
+          <button
+            class="filter-btn px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 transition"
+            data-category="government"
+          >
+            <i class="fas fa-building"></i> Government
+          </button>
+          <button
+            class="filter-btn px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300 transition"
+            data-category="residential"
+          >
+            <i class="fas fa-home"></i> Residential
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section
+      id="servicesGrid"
+      class="max-w-7xl mx-auto px-6 py-20 grid gap-10 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+    >
+      <!-- CARD 1 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-category="electronic"
+        data-title="Electronic Security Systems"
+      >
+        <a href="/images/elec1.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/elec1.jpg"
+            alt="Electronic Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-blue-600 text-5xl mb-6">
+            <i class="fas fa-cctv"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Electronic Security Systems
+          </h3>
+          <p class="text-gray-600">
+            Control Panel of Conventional fire Alarm system
+             installed at Ofborikoko Flow Station sapele.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-category="electronic"
+        data-title="Electronic Security Systems"
+      >
+        <a href="/images/elec2.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/elec2.jpg"
+            alt="Electronic Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-blue-600 text-5xl mb-6">
+            <i class="fas fa-cctv"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Electronic Security Systems
+          </h3>
+          <p class="text-gray-600">
+            System integration panel console. 
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-category="electronic"
+        data-title="Electronic Security Systems"
+      >
+        <a href="/images/elec3.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/elec3.jpg"
+            alt="Electronic Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-blue-600 text-5xl mb-6">
+            <i class="fas fa-cctv"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Electronic Security Systems
+          </h3>
+          <p class="text-gray-600">
+            Installation of Network Access Control system at United Nations House Abuja. 
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-aos-delay="100"
+        data-category="physical"
+        data-title="Physical & Structural Security"
+      >
+        <a href="/images/physical-security.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/sectional-garage.jpg"
+            alt="Physical Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-green-600 text-5xl mb-6">
+            <i class="fas fa-hard-hat"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Physical & Structural Security
+          </h3>
+          <p class="text-gray-600">
+            Design and implementation of secure infrastructures including
+            barriers, fencing, safes, vaults, and reinforced structures for
+            high-risk facilities.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 5 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-aos-delay="200"
+        data-category="banking"
+        data-title="Banking Equipment & Security Solutions"
+      >
+        <a href="/images/bank1.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/bank.jpg"
+            alt="Banking Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-yellow-600 text-5xl mb-6">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Banking Equipment & Security Solutions
+          </h3>
+          <p class="text-gray-600">
+            Installation of Automatic Revolving 
+            Door at Headquarters of the Nigerian Correctional Centre Abuja.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 6 -->
+      <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-aos-delay="200"
+        data-category="banking"
+        data-title="Banking Equipment & Security Solutions"
+      >
+        <a href="/images/bank2.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/bank2.jpg"
+            alt="Banking Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-yellow-600 text-5xl mb-6">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Banking Equipment & Security Solutions
+          </h3>
+          <p class="text-gray-600">
+             Installation of SAIMA Man Trap Doors ( Metal Detector Booth).
+          </p>
+        </div>
+      </div> 
+
+      <!-- CARD 7 -->
+      <!-- <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-aos-delay="300"
+        data-category="government"
+        data-title="Government & Corporate Security"
+      >
+        <a href="/images/government-security.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/government-security.jpg"
+            alt="Government Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-purple-600 text-5xl mb-6">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Government & Corporate Security
+          </h3>
+          <p class="text-gray-600">
+            Custom security solutions for government institutions and corporate
+            organizations, including surveillance, secure facilities, and
+            personnel management.
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD 8 -->
+      <!-- <div
+        class="service-card bg-white rounded-3xl shadow-lg transform transition-all duration-500 overflow-hidden"
+        data-aos="fade-up"
+        data-aos-delay="400"
+        data-category="residential"
+        data-title="Residential & Personal Security"
+      >
+        <a href="/images/residential-security.jpg" target="_blank" class="image-link">
+          <img
+            src="/images/residential-security.jpg"
+            alt="Residential Security"
+            class="w-full h-48 object-cover rounded-t-3xl cursor-pointer"
+          />
+        </a>
+        <div class="p-8">
+          <div class="text-red-600 text-5xl mb-6">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3 class="text-2xl font-semibold mb-3">
+            Residential & Personal Security
+          </h3>
+          <p class="text-gray-600">
+            Advanced home and personal security systems including smart locks,
+            alarms, CCTV, and integrated monitoring for peace of mind.
+          </p>
+        </div>
+      </div> -->
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <p class="text-sm">
+           <p>&copy; 2025 Gesley Board Limited. All rights reserved.</p>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div
+      id="lightboxModal"
+      class="fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center z-[9999] hidden"
+    >
+      <img
+        id="lightboxImage"
+        src=""
+        class="max-w-[90%] max-h-[90%] rounded-lg shadow-2xl"
+      />
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({ duration: 1000, once: true, offset: 120 });
+
+      const searchInput = document.getElementById("searchInput");
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const serviceCards = document.querySelectorAll(".service-card");
+
+      // Filter by category
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active-filter"));
+          btn.classList.add("active-filter");
+          const category = btn.getAttribute("data-category");
+          serviceCards.forEach((card) => {
+            card.style.display =
+              category === "all" || card.dataset.category === category
+                ? "block"
+                : "none";
+          });
+          searchInput.value = ""; // clear search when category is changed
+        });
+      });
+
+      // Live search
+      searchInput.addEventListener("keyup", () => {
+        const query = searchInput.value.toLowerCase();
+        serviceCards.forEach((card) => {
+          const title = card.dataset.title.toLowerCase();
+          card.style.display = title.includes(query) ? "block" : "none";
+        });
+      });
+    </script>
+
+    <!-- Lightbox JS -->
+    <script>
+      const modal = document.getElementById("lightboxModal");
+      const modalImg = document.getElementById("lightboxImage");
+
+      document.querySelectorAll(".image-link img").forEach((img) => {
+        img.addEventListener("click", (e) => {
+          e.preventDefault(); // don't open new tab immediately
+          modalImg.src = img.src;
+          modal.classList.remove("hidden");
+        });
+      });
+
+      modal.addEventListener("click", () => {
+        modal.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>

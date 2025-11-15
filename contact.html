@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – Gesley Broad Limited</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      #status {
+        transition: opacity 0.6s ease;
+        opacity: 1;
+      }
+      #status.hide {
+        opacity: 0;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-100">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html">
+          <img src="/images/logo.png" alt="logo" style="width: 120px" />
+        </a>
+
+        <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+          <a href="index.html" class="hover:text-blue-600 transition">Home</a>
+          <a href="about.html" class="hover:text-blue-600 transition">About</a>
+          <a href="projects.html" class="text-blue-600 font-semibold">Services</a>
+          <a href="contact.html" class="hover:text-blue-600 transition">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <section class="py-20 px-6">
+      <div class="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+        
+        <!-- Header Image -->
+        <div class="relative">
+          <img
+            src="/images/Picture1.png"
+            class="w-full h-64 object-cover"
+            alt="Contact Banner"
+          />
+          <div class="absolute inset-0 bg-black/50 flex items-center justify-center">
+            <h1 class="text-white text-4xl md:text-5xl font-bold tracking-wide">
+              Contact Us
+            </h1>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="p-10 grid grid-cols-1 md:grid-cols-2 gap-12">
+
+          <!-- Left Section -->
+          <div>
+            <h2 class="text-3xl font-semibold text-gray-800 mb-6">
+              Get in Touch
+            </h2>
+            <p class="text-gray-600 leading-relaxed mb-8">
+              Reach out to us for inquiries, consultations, or security
+              solutions. We are committed to providing reliable, world-class
+              services.
+            </p>
+
+            <!-- Address -->
+            <div class="flex items-start gap-4 mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                  d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                  d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-800">Office Address</h3>
+                <p class="text-gray-600">
+                  No 17 Olufemi Yakub Street,<br />Sangotedo Eti-Osa, Lagos
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-start gap-4 mb-6">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                  d="M2.25 6.75c0 8.285 6.715 15 15 15h1.5a2.25 2.25 0 002.25-2.25v-2.1a1.5 
+                                     1.5 0 00-1.21-1.47l-3.69-.74a1.5 1.5 0 00-1.53.75l-.7 1.2a11.25 11.25 
+                                     0 01-5.85-5.85l1.2-.7a1.5 1.5 0 00.75-1.53l-.74-3.69A1.5 1.5 
+                                     0 006.6 3h-2.1A2.25 2.25 0 002.25 5.25v1.5z" />
+              </svg>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-800">Phone Number</h3>
+                <p class="text-gray-600">+234 706 730 7573</p>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-4">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+                  d="M21.75 6.75l-8.954 5.588a1.5 1.5 0 01-1.592 0L2.25 6.75m19.5 0A2.25 
+                                     2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0v10.5a2.25 
+                                     2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75" />
+              </svg>
+              <div>
+                <h3 class="text-lg font-semibold text-gray-800">Email</h3>
+                <p class="text-gray-600">gesleybroadltd@gmail.com</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="bg-gray-50 p-8 rounded-xl shadow-inner">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6">Send Us a Message</h2>
+
+            <form id="contactForm" class="space-y-5">
+              
+              <div>
+                <label class="block text-gray-700 font-medium mb-1">Full Name</label>
+                <input
+                  type="text"
+                  name="from_name"
+                  id="from_name"
+                  required
+                  class="w-full p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div>
+                <label class="block text-gray-700 font-medium mb-1">Email Address</label>
+                <input
+                  type="email"
+                  name="reply_to"
+                  id="reply_to"
+                  required
+                  class="w-full p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none"
+                  placeholder="you@example.com"
+                />
+              </div>
+
+              <div>
+                <label class="block text-gray-700 font-medium mb-1">Message</label>
+                <textarea
+                  name="message"
+                  id="message"
+                  rows="5"
+                  required
+                  class="w-full p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none"
+                  placeholder="Write your message..."
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                id="button"
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition"
+              >
+                Send Message
+              </button>
+
+              <p id="status" class="mt-3 text-center text-sm"></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-10">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <p class="text-sm">&copy; 2025 Gesley Board Limited. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- EmailJS Script -->
+    <script>
+      emailjs.init("YCaCtSefr_snwAvJE"); // Public key
+
+      const form = document.getElementById("contactForm");
+      const btn = document.getElementById("button");
+      const status = document.getElementById("status");
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        if (!from_name.value || !reply_to.value || !message.value) {
+          status.innerHTML = "❌ All fields are required!";
+          status.classList.remove("hide");
+          return;
+        }
+
+        btn.innerText = "Sending...";
+        status.innerHTML = "Sending...";
+        status.classList.remove("hide");
+
+        emailjs.sendForm("service_wduulyb", "template_whjs0jp", "#contactForm").then(
+          function () {
+            btn.innerText = "Send Message";
+            status.innerHTML = "✔️ Message sent successfully!";
+            form.reset();
+            setTimeout(() => status.classList.add("hide"), 3000);
+          },
+          function (error) {
+            console.error("EmailJS error:", error);
+            btn.innerText = "Send Message";
+            status.innerHTML = "❌ Failed to send message. Please try again.";
+            setTimeout(() => status.classList.add("hide"), 5000);
+          }
+        );
+      });
+    </script>
+
+  </body>
+</html>
